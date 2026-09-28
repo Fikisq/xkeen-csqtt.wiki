@@ -1,9 +1,9 @@
-### XKeen UI
+### XKeen UI CSQTT
 
 - [Главная](Home)
 - [Руководство](Guide)
-- [FAQ](FAQ)
+- [Частые вопросы](FAQ)
 
 ---
 
-[Релизы](https://github.com/zxc-rv/XKeen-UI/releases) · [Issues](https://github.com/zxc-rv/XKeen-UI/issues)
+[Релизы](https://github.com/Fikisq/xkeen-csqtt/releases) · [Исходный код](https://github.com/Fikisq/xkeen-csqtt)
